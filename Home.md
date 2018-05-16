@@ -13,3 +13,7 @@
 - [Joint Probability Distribution](https://en.wikipedia.org/wiki/Joint_probability_distribution)
 - [Marginal Distribution](https://en.wikipedia.org/wiki/Marginal_distribution)
 - [Independence](https://en.wikipedia.org/wiki/Independence_(probability_theory))
+- [Correlation](https://en.wikipedia.org/wiki/Correlation_and_dependence)
+- [Pearson Correlation Coefficient](https://en.wikipedia.org/wiki/Pearson_correlation_coefficient)
+- [Covariance](https://en.wikipedia.org/wiki/Covariance)
+
