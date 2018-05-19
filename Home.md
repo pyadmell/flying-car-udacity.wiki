@@ -17,5 +17,5 @@
 - [Pearson Correlation Coefficient](https://en.wikipedia.org/wiki/Pearson_correlation_coefficient)
 - [Covariance](https://en.wikipedia.org/wiki/Covariance)
 - [Jupyter notebooks teaching the intuition underlying Kalman Filters](https://github.com/rlabbe/Kalman-and-Bayesian-Filters-in-Python)
-- [Statistics 101, taught by Sebastian Thrun] (https://classroom.udacity.com/courses/st101)
+- [Statistics 101 by Sebastian Thrun] (https://classroom.udacity.com/courses/st101)
 
