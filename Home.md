@@ -16,4 +16,6 @@
 - [Correlation](https://en.wikipedia.org/wiki/Correlation_and_dependence)
 - [Pearson Correlation Coefficient](https://en.wikipedia.org/wiki/Pearson_correlation_coefficient)
 - [Covariance](https://en.wikipedia.org/wiki/Covariance)
+- [Jupyter notebooks teaching the intuition underlying Kalman Filters](https://github.com/rlabbe/Kalman-and-Bayesian-Filters-in-Python)
+- [Udacity's Intro to Statistics Course, taught by Sebastian Thrun] (https://classroom.udacity.com/courses/st101)
 
