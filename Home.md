@@ -18,4 +18,7 @@
 - [Covariance](https://en.wikipedia.org/wiki/Covariance)
 - [Jupyter notebooks teaching the intuition underlying Kalman Filters](https://github.com/rlabbe/Kalman-and-Bayesian-Filters-in-Python)
 - [Statistics 101](https://classroom.udacity.com/courses/st101) by Sebastian Thrun
+- [Estimation for quadrotors](https://www.overleaf.com/read/vymfngphcccj#/54894644/)
+- [Magnetometer](https://en.wikipedia.org/wiki/Magnetometer)
+- [EKF state design tradeoff](https://eresearch.ozyegin.edu.tr/bitstream/handle/10679/947/Fusing%20inertial%20sensor%20data%20in%20an%20extended%20kalman%20filter%20for%203D%20camera%20tracking.pdf?sequence=2&isAllowed=y)
 
