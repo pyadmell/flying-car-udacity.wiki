@@ -21,4 +21,7 @@
 - [Estimation for quadrotors](https://www.overleaf.com/read/vymfngphcccj#/54894644/)
 - [Magnetometer](https://en.wikipedia.org/wiki/Magnetometer)
 - [EKF state design tradeoff](https://eresearch.ozyegin.edu.tr/bitstream/handle/10679/947/Fusing%20inertial%20sensor%20data%20in%20an%20extended%20kalman%20filter%20for%203D%20camera%20tracking.pdf?sequence=2&isAllowed=y)
+- [UKF](https://www.seas.harvard.edu/courses/cs281/papers/unscented.pdf)
+- [UKF detailed](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.5.2891&rep=rep1&type=pdf)
+- [Unscented transform](https://www.cs.unc.edu/~welch/kalman/media/pdf/ACC02-IEEE1357.PDF)
 
