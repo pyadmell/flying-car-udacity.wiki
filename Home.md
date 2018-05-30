@@ -24,4 +24,6 @@
 - [UKF](https://www.seas.harvard.edu/courses/cs281/papers/unscented.pdf)
 - [UKF detailed](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.5.2891&rep=rep1&type=pdf)
 - [Unscented transform](https://www.cs.unc.edu/~welch/kalman/media/pdf/ACC02-IEEE1357.PDF)
+- [Covariance correction step for Kalman filtering](http://muellerlab.berkeley.edu/wp-content/uploads/2016/11/P_2016_CovarianceCorrectionStepForKalmanFilteringWithAnAttitude.pdf)
+- [Sensor fusion for quadrotor](http://www.mwm.im/ResearchFiles/Papers/FusingUltra-widebandRangeMeasurementsWithAccelerometersAndRateGyroscopesForQuadrocopterStateEstimation.pdf)
 
