@@ -8,6 +8,11 @@
 
 - [Sampling-based Algorithms for Optimal Motion Planning](https://arxiv.org/abs/1105.1186)
 
+## Control
+- Indoor Navigation Strategies for Aerial Autonomous Systems: by Laura Elena Munoz Hernandez, Pedro Castillo-Garcia, and Pedro Garcia Gil
+
+- Planning Algorithms: by Steven M. LaValle. It has free ebook edition. The link is here: http://planning.cs.uiuc.edu/
+
 ## Estimation
 
 - [Joint Probability Distribution](https://en.wikipedia.org/wiki/Joint_probability_distribution)
