@@ -1,17 +1,34 @@
 # Notes:
 
+## Motors and Speed Controllers
+
+* http://www.quantumdev.com/brushless-motors-vs-brush-motors-whats-the-difference/
+
+* http://www.electronicdesign.com/electromechanical/what-s-difference-between-brush-dc-and-brushless-dc-motors
+
+* https://en.wikipedia.org/wiki/Electronic_speed_control
+
+* https://www.youtube.com/watch?v=OZNxbxL7cdc
+
 ## Frame and Coordinate Systems
 
+- [3-Axis Gimbal Simulator](https://github.com/udacity/FCND-Gimbal-Demo/releases)
 - [Euler rotations](http://danceswithcode.net/engineeringnotes/rotations_in_3d/rotations_in_3d_part1.html)
 
 ## Motion Planning
 
+- [Interactive Visualizations of Path Planning Algorithms](https://qiao.github.io/PathFinding.js/visual/)
 - [Sampling-based Algorithms for Optimal Motion Planning](https://arxiv.org/abs/1105.1186)
+- [Path Planning for Non-Circular Micro Aerial Vehicles in Constrained Environments](https://www.cs.cmu.edu/~maxim/files/pathplanforMAV_icra13.pdf)
 
 ## Control
 - Indoor Navigation Strategies for Aerial Autonomous Systems: by Laura Elena Munoz Hernandez, Pedro Castillo-Garcia, and Pedro Garcia Gil
 
 - Planning Algorithms: by Steven M. LaValle. It has free ebook edition. The link is here: http://planning.cs.uiuc.edu/
+
+- [Feed-Forward Parameter Identification](http://www.dynsyslab.org/wp-content/papercite-data/pdf/schoellig-acc12.pdf)
+
+- [Feasibility of Motion Primitives for Choreography](http://flyingmachinearena.org/wp-content/publications/2011/schoellig_feasibility_of_motion_primitives.pdf)
 
 ## Estimation
 
